@@ -45,7 +45,15 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 import { getFirestore, collection, getDocs, query, where } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
-const FIREBASE_CONFIG = {apiKey:"ضع_API_KEY_هنا",authDomain:"ضع_PROJECT_ID.firebaseapp.com",projectId:"ضع_PROJECT_ID",storageBucket:"ضع_PROJECT_ID.appspot.com",messagingSenderId:"ضع_SENDER_ID",appId:"ضع_APP_ID"};
+const FIREBASE_CONFIG = {
+  apiKey: "AIzaSyC23lEVqpHmJT89gAAQonyNtT7hS_ljZRI",
+  authDomain: "dehar-shop-85220.firebaseapp.com",
+  projectId: "dehar-shop-85220",
+  storageBucket: "dehar-shop-85220.firebasestorage.app",
+  messagingSenderId: "847074186306",
+  appId: "1:847074186306:web:85b793ddffdebef5d549db",
+  measurementId: "G-XZWJTTSCEK"
+};
 const phone="213552966018"; document.getElementById("wa").href="https://wa.me/"+phone;
 let items=[],cart=[];
 const demo=[
