@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b14"><title>DEHAR SHOP | عالمك الرقمي</title>
+<meta name="description" content="متجر DEHAR SHOP لإكسسوارات الهواتف والخدمات الرقمية وشحن الألعاب.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+:root{--bg:#080b14;--card:#111b2c;--line:#26344a;--blue:#287bff;--cyan:#38d8ff;--txt:#f4f8ff;--muted:#9aabc4}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#122d57 0,transparent 34%),var(--bg);color:var(--txt);font-family:Cairo,Arial,sans-serif}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit}.wrap{width:min(1150px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#080b14dc;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font-size:21px;font-weight:900;letter-spacing:1px}.brand b{background:linear-gradient(90deg,var(--cyan),var(--blue));color:transparent;background-clip:text}.brand small{display:block;font-size:9px;color:var(--cyan);letter-spacing:4px}
+.btn{border:0;border-radius:12px;padding:11px 16px;background:linear-gradient(110deg,var(--blue),#18bde9);color:white;font-weight:800;cursor:pointer}.ghost{background:#152238;border:1px solid var(--line)}
+.hero{padding:65px 0 42px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:25px}.pill{display:inline-block;color:#9cecff;border:1px solid #23648c;background:#0c2031;padding:6px 12px;border-radius:30px;font-size:12px}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.25;margin:16px 0}.gradient{background:linear-gradient(90deg,#fff,#54d9ff,#4388ff);color:transparent;background-clip:text}
+.hero p,.sub{color:var(--muted);line-height:2}.heroArt{height:300px;border-radius:50%;width:300px;max-width:80vw;margin:auto;background:radial-gradient(circle at 35% 30%,#54e4ff,#2675ff 35%,#102449 67%,#080b14 75%);box-shadow:0 0 90px #1769db55;display:grid;place-items:center;font-size:34px;font-weight:900;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px) rotate(3deg)}}
+.stats,.cats,.products{display:grid;gap:14px}.stats{grid-template-columns:repeat(3,1fr);margin:10px auto 45px}.stats div,.cat,.product{border:1px solid var(--line);background:linear-gradient(145deg,#14233a,#0d1523);border-radius:18px;padding:17px}.stats div{text-align:center;font-size:12px;color:var(--muted)}.stats b{display:block;color:white;font-size:14px}
+section{padding:25px 0 45px}.heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:18px}.heading h2{margin:0;font-size:25px}.heading p{margin:5px 0 0;color:var(--muted);font-size:12px}
+.cats{grid-template-columns:repeat(4,1fr)}.cat{cursor:pointer;text-align:right;color:white;transition:.2s}.cat:hover,.product:hover{transform:translateY(-4px);border-color:#318bff}.cat i{font-size:28px;font-style:normal}.cat h3{margin:7px 0 0;font-size:15px}.cat small{color:var(--muted)}
+.tools{display:flex;gap:10px;margin-bottom:16px}.tools input,.tools select,.field{background:#0e1929;color:white;border:1px solid var(--line);border-radius:12px;padding:12px;outline:none}.tools input{flex:1;min-width:0}.products{grid-template-columns:repeat(4,1fr)}.product{padding:0;overflow:hidden;transition:.2s}.photo{height:145px;display:grid;place-items:center;font-size:52px;background:radial-gradient(circle,#173d70,#0c1525 72%)}.pbody{padding:13px}.pbody h3{font-size:14px;margin:0 0 5px}.pbody p{font-size:11px;color:var(--muted);min-height:20px}.row{display:flex;justify-content:space-between;align-items:center;gap:8px}.price{color:#8be8ff;font-weight:900;font-size:13px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}.wa{position:fixed;bottom:18px;left:18px;z-index:8;background:#13ad70;padding:12px 17px;border-radius:40px;font-weight:800}
+.modal{display:none;position:fixed;inset:0;background:#000a;z-index:20;place-items:center;padding:15px}.modal.show{display:grid}.box{background:#101b2c;border:1px solid var(--line);border-radius:20px;padding:22px;width:min(480px,100%);max-height:90vh;overflow:auto}.box h3{margin-top:0}.field{display:block;width:100%;margin:8px 0}.cartline{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center;padding-top:45px}.heroArt{height:230px;width:230px}.cats{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:440px){.stats{grid-template-columns:1fr}.tools{flex-wrap:wrap}.tools input{flex-basis:100%}.products{gap:9px}.photo{height:115px}.pbody{padding:10px}.heading h2{font-size:21px}}
+</style></head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#">DEHAR <b>SHOP</b><small>DIGITAL WORLD</small></a><button class="btn ghost" id="openCart">🛒 السلة <span id="count">0</span></button></nav></div></header>
+<main class="wrap">
+<div class="hero"><div><span class="pill">✦ عالم التقنية بين يديك</span><h1>كل ما تحتاجه<br><span class="gradient">في مكان واحد.</span></h1><p>إكسسوارات الهواتف، خدمات رقمية، اشتراكات وشحن ألعاب — تسوّق بسهولة واطلب مباشرة دون إنشاء حساب.</p><a class="btn" href="#shop">اكتشف المتجر ←</a></div><div class="heroArt">DEHAR</div></div>
+<div class="stats"><div><b>طلب سهل</b>دون إنشاء حساب</div><div><b>خدمات متنوعة</b>منتجات وخدمات رقمية</div><div><b>تواصل مباشر</b>عبر واتساب</div></div>
+<section id="categories"><div class="heading"><div><h2>الأقسام</h2><p>اختر القسم الذي تبحث عنه</p></div></div><div class="cats">
+<button class="cat" data-cat="accessories"><i>🎧</i><h3>إكسسوارات الهواتف</h3><small>كابلات وشواحن وكفرات</small></button>
+<button class="cat" data-cat="icloud"><i>☁️</i><h3>خدمات iCloud</h3><small>مساعدة مشروعة للحسابات والأجهزة</small></button>
+<button class="cat" data-cat="subscriptions"><i>🎬</i><h3>الاشتراكات</h3><small>خدمات التطبيقات والترفيه</small></button>
+<button class="cat" data-cat="games"><i>🎮</i><h3>شحن الألعاب</h3><small>رصيد الألعاب حسب التوفر</small></button>
+</div></section>
+<section id="shop"><div class="heading"><div><h2>منتجاتنا وخدماتنا</h2><p>تظهر المنتجات التي تضيفها من لوحة الإدارة هنا.</p></div></div>
+<div class="tools"><input id="search" placeholder="ابحث عن منتج..."><select id="filter"><option value="all">كل الأقسام</option><option value="accessories">إكسسوارات</option><option value="icloud">iCloud</option><option value="subscriptions">اشتراكات</option><option value="games">شحن ألعاب</option></select></div><div class="products" id="products"><p class="sub">جارٍ تحميل المنتجات...</p></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> DEHAR SHOP — جميع الحقوق محفوظة. <span id="contact"></span></div></footer>
+<a class="wa" id="wa" href="https://wa.me/213552966018" target="_blank">WhatsApp</a>
+<div class="modal" id="cartModal"><div class="box"><div class="row"><h3>سلة الطلبات</h3><button class="btn ghost" id="closeCart">إغلاق</button></div><div id="cartLines"></div><hr style="border-color:#26344a"><h3>بيانات الطلب</h3><input class="field" id="customerName" placeholder="الاسم الكامل"><input class="field" id="customerPhone" placeholder="رقم الهاتف" inputmode="tel"><input class="field" id="customerAddress" placeholder="العنوان / البلدية (للتوصيل)"><textarea class="field" id="customerNote" placeholder="ملاحظة إضافية (اختياري)"></textarea><button class="btn" style="width:100%" id="sendOrder">إرسال الطلب عبر واتساب</button><small class="sub">لا يوجد دفع إلكتروني في هذه النسخة. يتم تأكيد السعر والتوفر مع المتجر.</small></div></div>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, collection, getDocs, query, where } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+const FIREBASE_CONFIG = {apiKey:"ضع_API_KEY_هنا",authDomain:"ضع_PROJECT_ID.firebaseapp.com",projectId:"ضع_PROJECT_ID",storageBucket:"ضع_PROJECT_ID.appspot.com",messagingSenderId:"ضع_SENDER_ID",appId:"ضع_APP_ID"};
+const phone="213552966018"; document.getElementById("wa").href="https://wa.me/"+phone;
+let items=[],cart=[];
+const demo=[
+{id:"d1",name:"كابل شحن Type-C",category:"accessories",price:0,description:"إكسسوارات الهواتف",emoji:"🔌",active:true},
+{id:"d2",name:"شاحن سريع",category:"accessories",price:0,description:"إكسسوارات الهواتف",emoji:"🔋",active:true},
+{id:"d3",name:"سماعة بلوتوث",category:"accessories",price:0,description:"إكسسوارات الهواتف",emoji:"🎧",active:true},
+{id:"d4",name:"كفر حماية",category:"accessories",price:0,description:"إكسسوارات الهواتف",emoji:"📱",active:true},
+{id:"d5",name:"خدمات iCloud المسموحة",category:"icloud",price:0,description:"للأجهزة والحسابات المملوكة للعميل",emoji:"☁️",active:true},
+{id:"d6",name:"اشتراكات تطبيقات",category:"subscriptions",price:0,description:"تأكد من الباقة والتوفر قبل الطلب",emoji:"🎬",active:true},
+{id:"d7",name:"شحن PUBG Mobile",category:"games",price:0,description:"تأكيد الفئة والسعر قبل الطلب",emoji:"🎮",active:true},
+{id:"d8",name:"شحن Free Fire",category:"games",price:0,description:"تأكيد الفئة والسعر قبل الطلب",emoji:"🔥",active:true}
+];
+const cfgReady=!Object.values(FIREBASE_CONFIG).some(v=>String(v).includes("ضع_"));
+async function load(){items=demo;if(cfgReady){try{const app=initializeApp(FIREBASE_CONFIG),db=getFirestore(app);const snap=await getDocs(query(collection(db,"products"),where("active","==",true)));items=snap.docs.map(d=>({id:d.id,...d.data()}));}catch(e){console.warn("Firebase load:",e)}}render()}
+function render(){const q=document.getElementById("search").value.trim().toLowerCase(),f=document.getElementById("filter").value;const list=items.filter(p=>(f==="all"||p.category===f)&&((p.name||"").toLowerCase().includes(q)||(p.description||"").toLowerCase().includes(q)));document.getElementById("products").innerHTML=list.length?list.map(p=>`<article class="product"><div class="photo">${p.imageUrl?`<img src="${p.imageUrl}" alt="" style="width:100%;height:100%;object-fit:cover">`:p.emoji||"📦"}</div><div class="pbody"><h3>${esc(p.name)}</h3><p>${esc(p.description||"")}</p><div class="row"><span class="price">${Number(p.price)>0?Number(p.price).toLocaleString("fr-DZ")+" دج":"السعر عند الطلب"}</span><button class="btn add" data-id="${p.id}">أضف للسلة</button></div></div></article>`).join(""):'<p class="sub">لا توجد منتجات حالياً في هذا القسم.</p>';document.querySelectorAll(".add").forEach(b=>b.onclick=()=>{const p=items.find(x=>x.id===b.dataset.id);cart.push(p);document.getElementById("count").textContent=cart.length;showCart()})}
+function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function showCart(){document.getElementById("cartLines").innerHTML=cart.length?cart.map((p,i)=>`<div class="cartline"><span>${esc(p.name)}</span><span>${Number(p.price)>0?Number(p.price).toLocaleString("fr-DZ")+" دج":"السعر عند الطلب"} <button data-remove="${i}" style="color:#ff8292;background:none;border:0">×</button></span></div>`).join(""):'<p class="sub">السلة فارغة.</p>';document.getElementById("cartModal").classList.add("show");document.querySelectorAll("[data-remove]").forEach(b=>b.onclick=()=>{cart.splice(+b.dataset.remove,1);document.getElementById("count").textContent=cart.length;showCart()})}
+document.getElementById("openCart").onclick=showCart;document.getElementById("closeCart").onclick=()=>document.getElementById("cartModal").classList.remove("show");document.getElementById("cartModal").onclick=e=>{if(e.target.id==="cartModal")e.currentTarget.classList.remove("show")};
+document.getElementById("sendOrder").onclick=()=>{if(!cart.length)return alert("السلة فارغة");const n=document.getElementById("customerName").value.trim(),p=document.getElementById("customerPhone").value.trim(),a=document.getElementById("customerAddress").value.trim(),note=document.getElementById("customerNote").value.trim();if(!n||!p)return alert("أدخل الاسم ورقم الهاتف");const lines=cart.map((x,i)=>`${i+1}- ${x.name} (${x.price?x.price+" دج":"السعر عند الطلب"})`).join("\n");const msg=`طلب جديد من DEHAR SHOP\nالاسم: ${n}\nالهاتف: ${p}\nالعنوان: ${a||"غير محدد"}\nالمنتجات:\n${lines}\nملاحظة: ${note||"لا يوجد"}\nيرجى تأكيد السعر والتوفر.`;window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(msg),"_blank")};
+document.getElementById("search").oninput=render;document.getElementById("filter").onchange=render;document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{document.getElementById("filter").value=b.dataset.cat;render();document.getElementById("shop").scrollIntoView()});document.getElementById("year").textContent=new Date().getFullYear();load();
+</script></body></html>
